@@ -1,0 +1,11 @@
+# Environment files (never commit API keys or secrets to GitHub)
+.env
+.env.local
+.env.*.local
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+node_modules/

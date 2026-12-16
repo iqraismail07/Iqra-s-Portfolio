@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Iqra Ismail — Aspiring Software Developer focused on Python and Databases." />
+  <title>Iqra Ismail — Aspiring Software Developer | Portfolio</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230B1426'/%3E%3Cpath d='M16 5L27 16L16 27L5 16Z' fill='%232563EB'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="tab-view">
+  <!-- Subtle architectural grid + faint math symbols backdrop -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+  <div class="math-bg" aria-hidden="true">
+    <span class="math-sym s1">&pi;</span>
+    <span class="math-sym s2">&sum;</span>
+    <span class="math-sym s3">&radic;</span>
+    <span class="math-sym s4">&infin;</span>
+    <span class="math-sym s5">&int;</span>
+    <span class="math-sym s6">&pi;</span>
+    <span class="math-sym s7">&sum;</span>
+    <span class="math-sym s8">&radic;</span>
+    <span class="math-sym s9">&infin;</span>
+    <span class="math-sym s10">&int;</span>
+  </div>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="Home">
+        <span class="brand-mark" aria-hidden="true">II</span>
+        <span id="nav-brand" class="brand-text">Iqra Ismail</span>
+      </a>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+        <ul id="nav-links" class="nav-links"></ul>
+      </nav>
+
+      <div class="nav-right">
+        <div id="nav-social" class="nav-social"></div>
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        >
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. Home / Hero -->
+    <section id="home" class="section hero-section" data-nav-label="Home">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <div id="hero-badge" class="status-badge" hidden></div>
+          <h1 id="hero-name" class="hero-name"></h1>
+          <div class="hero-bar" aria-hidden="true"></div>
+          <p id="hero-role" class="hero-role"></p>
+          <p id="hero-intro" class="hero-intro"></p>
+          <ul id="hero-highlights" class="pill-list hero-highlights" hidden></ul>
+          <div id="hero-actions" class="hero-actions"></div>
+        </div>
+
+        <div class="hero-photo-wrap">
+          <div class="portrait-card">
+            <div class="portrait-ring">
+              <div id="hero-avatar" class="avatar-frame"></div>
+            </div>
+            <div class="portrait-caption">
+              <span id="portrait-name" class="portrait-name"></span>
+              <span id="portrait-role" class="portrait-role"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="home-overview" class="container home-overview" hidden></div>
+    </section>
+
+    <!-- 2. About -->
+    <section id="about" class="section" data-nav-label="About">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head-left">
+            <span class="section-eyebrow" data-eyebrow></span>
+            <h2 class="section-title">About</h2>
+            <div class="section-bar" aria-hidden="true"></div>
+          </div>
+          <span class="section-watermark" data-watermark aria-hidden="true"></span>
+        </div>
+        <div id="about-content" class="about-layout"></div>
+      </div>
+    </section>
+
+    <!-- 3. Education -->
+    <section id="education" class="section" data-nav-label="Education">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head-left">
+            <span class="section-eyebrow" data-eyebrow></span>
+            <h2 class="section-title">Education</h2>
+            <div class="section-bar" aria-hidden="true"></div>
+          </div>
+          <span class="section-watermark" data-watermark aria-hidden="true"></span>
+        </div>
+        <div id="education-list" class="timeline-list"></div>
+        <div id="education-coursework" class="education-coursework" hidden></div>
+      </div>
+    </section>
+
+    <!-- 4. Skills -->
+    <section id="skills" class="section" data-nav-label="Skills">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head-left">
+            <span class="section-eyebrow" data-eyebrow></span>
+            <h2 class="section-title">Skills</h2>
+            <div class="section-bar" aria-hidden="true"></div>
+          </div>
+          <span class="section-watermark" data-watermark aria-hidden="true"></span>
+        </div>
+        <div id="skills-grid" class="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- 5. Projects -->
+    <section id="projects" class="section" data-nav-label="Projects">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head-left">
+            <span class="section-eyebrow" data-eyebrow></span>
+            <h2 class="section-title">Projects</h2>
+            <div class="section-bar" aria-hidden="true"></div>
+          </div>
+          <span class="section-watermark" data-watermark aria-hidden="true"></span>
+        </div>
+        <div id="projects-grid" class="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- 6. Certificates -->
+    <section id="certificates" class="section" data-nav-label="Certificates">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head-left">
+            <span class="section-eyebrow" data-eyebrow></span>
+            <h2 class="section-title">Certificates</h2>
+            <div class="section-bar" aria-hidden="true"></div>
+          </div>
+          <span class="section-watermark" data-watermark aria-hidden="true"></span>
+        </div>
+        <div id="certificates-grid" class="certificates-grid"></div>
+      </div>
+    </section>
+
+    <!-- 7. Contact -->
+    <section id="contact" class="section" data-nav-label="Contact">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head-left">
+            <span class="section-eyebrow" data-eyebrow></span>
+            <h2 class="section-title">Contact</h2>
+            <div class="section-bar" aria-hidden="true"></div>
+          </div>
+          <span class="section-watermark" data-watermark aria-hidden="true"></span>
+        </div>
+        <div id="contact-layout" class="contact-layout"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-rule" aria-hidden="true"></div>
+    <div class="container footer-inner">
+      <p id="footer-text"></p>
+      <div class="footer-right">
+        <div id="footer-links" class="footer-links"></div>
+        <a href="#home" class="back-to-top" aria-label="Back to top">&uarr; Top</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for Certificate Images -->
+  <div
+    id="cert-modal"
+    class="modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="cert-modal-title"
+    hidden
+  >
+    <div class="modal-backdrop" id="cert-modal-backdrop"></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="cert-modal-title" class="modal-title"></h3>
+        <button
+          type="button"
+          id="cert-modal-close"
+          class="modal-close"
+          aria-label="Close certificate preview"
+        >
+          &times;
+        </button>
+      </div>
+      <div class="modal-body">
+        <img id="cert-modal-img" src="" alt="" />
+        <p id="cert-modal-error" class="modal-error" hidden>
+          Certificate image could not be loaded. Check the file path in content.js.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal for CV Preview -->
+  <div
+    id="cv-modal"
+    class="modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="cv-modal-title"
+    hidden
+  >
+    <div class="modal-backdrop" id="cv-modal-backdrop"></div>
+    <div class="modal-dialog modal-dialog-cv">
+      <div class="modal-header">
+        <h3 id="cv-modal-title" class="modal-title">Curriculum Vitae</h3>
+        <div class="modal-header-actions">
+          <a id="cv-modal-open" class="btn btn-secondary btn-sm" href="#" target="_blank" rel="noopener noreferrer">Open PDF &#8599;</a>
+          <a id="cv-modal-download" class="btn btn-primary btn-sm" href="#" download>Download</a>
+          <button
+            type="button"
+            id="cv-modal-close"
+            class="modal-close"
+            aria-label="Close CV preview"
+          >
+            &times;
+          </button>
+        </div>
+      </div>
+      <div class="modal-body modal-body-cv">
+        <iframe id="cv-modal-frame" class="cv-modal-frame" src="about:blank" title="Curriculum Vitae PDF Preview"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Portfolio AI Assistant -->
+  <div id="ai-assistant" class="ai-assistant" hidden>
+    <div
+      id="ai-panel"
+      class="ai-panel"
+      role="dialog"
+      aria-modal="false"
+      aria-labelledby="ai-title"
+      hidden
+    >
+      <div class="ai-header">
+        <div class="ai-header-info">
+          <span class="ai-avatar-badge" aria-hidden="true">&#10022;</span>
+          <div>
+            <h3 id="ai-title" class="ai-title">Iqra AI Assistant</h3>
+            <p id="ai-subtitle" class="ai-subtitle">Portfolio Guide</p>
+          </div>
+        </div>
+        <div class="ai-header-actions">
+          <button
+            type="button"
+            id="ai-clear"
+            class="ai-icon-btn"
+            aria-label="Reset conversation"
+            title="Reset conversation"
+          >
+            &#8635;
+          </button>
+          <button
+            type="button"
+            id="ai-close"
+            class="ai-icon-btn"
+            aria-label="Close AI Assistant"
+          >
+            &times;
+          </button>
+        </div>
+      </div>
+
+      <div id="ai-messages" class="ai-messages" aria-live="polite"></div>
+      <div id="ai-prompts" class="ai-prompts" hidden></div>
+
+      <form id="ai-form" class="ai-form" novalidate>
+        <input
+          id="ai-input"
+          class="ai-input"
+          type="text"
+          placeholder="Ask about skills, projects, education..."
+          autocomplete="off"
+          maxlength="400"
+        />
+        <button type="submit" id="ai-send" class="btn btn-primary btn-sm ai-send">
+          Send &#8594;
+        </button>
+      </form>
+    </div>
+
+    <button
+      type="button"
+      id="ai-fab"
+      class="ai-fab"
+      aria-expanded="false"
+      aria-controls="ai-panel"
+    >
+      <span class="ai-fab-icon" aria-hidden="true">&#10022;</span>
+      <span id="ai-fab-label" class="ai-fab-label">Ask Iqra AI</span>
+    </button>
+  </div>
+
+  <script src="content.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
